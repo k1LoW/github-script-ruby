@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2.6.3](https://github.com/k1LoW/github-script-ruby/compare/v2.6.2...v2.6.3) - 2027-01-01
+
+- chore(deps-dev): bump addressable from 2.9.0 to 2.9.1 in the bundler group across 1 directory by @dependabot[bot] in https://github.com/k1LoW/github-script-ruby/pull/41
+
 ## [v2.6.2](https://github.com/k1LoW/github-script-ruby/compare/v2.6.1...v2.6.2) - 2026-06-22
 
 - fix: update erb and net-imap default gems to resolve Trivy CVEs by @k1LoW in https://github.com/k1LoW/github-script-ruby/pull/39
